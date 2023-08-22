@@ -39614,12 +39614,12 @@
     "5777": {
       "events": {},
       "links": {},
-      "address": "0x427FB20fcf9Ee44c45262715130d7BdAA9E1C0d6",
-      "transactionHash": "0x13d740db915a9ced8820453cb44ab80313c520f2cdc9c0a7bd5f9e03be100d42"
+      "address": "0x055580EEB3e679D1E574b7f9F20B661939eE665e",
+      "transactionHash": "0x0aa6480d9f6df38e7a6a93f808d541cf5984eafd5109aae66b994da5d6487fd6"
     }
   },
   "schemaVersion": "3.4.13",
-  "updatedAt": "2023-08-18T18:04:17.813Z",
+  "updatedAt": "2023-08-22T20:36:35.982Z",
   "networkType": "ethereum",
   "devdoc": {
     "kind": "dev",
