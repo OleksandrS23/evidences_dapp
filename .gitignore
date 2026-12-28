@@ -21,3 +21,11 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# secrets stay out of git
+.env
+.env.*
+!.env.example
+serviceAccount.json
+*.key
+*.pem
